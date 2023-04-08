@@ -1,0 +1,5 @@
+- **main**
+- **release**: When this branch is updated, Code is deployed via s3 
+- **feature/{issue-id}**: add a new feature
+- **fix/{issue-id}**: fix a bug
+- _**develop branch**: may introduced when this product becomes more complex._
